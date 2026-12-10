@@ -1,1 +1,17 @@
-No Evolution X build has been published for spring yet.
+EVOLUTION-X 12.5 BUILD 10-12-2026
+
+- Stock kernel 6.1.157
+- OTA support
+- Lunaris Dolby
+- MIUI Camera
+- Torch strength control
+- Charge control (FastCharge)
+- Fix Settings > Display crash
+- Fix deep buffer audio routing
+- Recovery: fix fastbootd USB, add touch firmware
+- Many SELinux fixes
+
+Support Group: https://t.me/xiaomi_spring_support
+Updates: https://t.me/xiaomi_spring_updates
+
+****{Build by https://t.me/IM_ATOM7890}****
