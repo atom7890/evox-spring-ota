@@ -1,15 +1,8 @@
-EVOLUTION-X 12.5 BUILD 10-12-2026
+EVOLUTION-X 12.5 BUILD 12-12-2026
 
-- Stock kernel 6.1.157
-- OTA support
-- Lunaris Dolby
-- MIUI Camera
-- Torch strength control
-- Charge control (FastCharge)
-- Fix Settings > Display crash
-- Fix deep buffer audio routing
-- Recovery: fix fastbootd USB, add touch firmware
-- Many SELinux fixes
+• Switched to the spring OSS-Kernel
+• Fixed touch and double tap to wake on Tianma (FT8725) panels
+• XiaomiParts added: thermal profiles, display saturation, clear speaker
 
 Support Group: https://t.me/xiaomi_spring_support
 Updates: https://t.me/xiaomi_spring_updates
